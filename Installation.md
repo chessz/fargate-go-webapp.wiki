@@ -1,0 +1,42 @@
+# Installation
+
+## Introduction
+
+This will orchestrate a Terraform deployment onto any region of your choice in AWS account.
+
+## Pre-requisite
+
+Few of command line interfaces (CLIs) that's required to deploy this Patchwork Go Application to AWS.
+
+** Note: This is the current version (Windows choco), and likely other version slightly older/newer would work too. 
+
+* Terraform CLI (``e.g Terraform v.1.6.3``)
+* AWS CLI (``e.g aws-cli/2.13.32 Python/3.11.6 Windows/10 exe/AMD64 prompt/off``)
+  * Programmatically Access Key/Secrets
+  * Configured
+* Docker ``e.g Docker version 24.0.7, build afdd53b``
+* GIT CLI ``e.g git version 2.42.0.windows.1``
+  * Git configuration setup to clone the repo
+
+## Step-by-step instruction (Manual)
+
+1. Clone this repository ``git clone git@github.com:chessz/<name of the repo>.git``
+2. Go to terraform folder and create the terraform.tfvars file as follows
+```
+aws_access_key = youraccesskey
+aws_secret_key = yoursecretkey
+aws_region = yourawsregion
+```
+3. Run terraform command and start create your infrastructure
+```
+cd terraform
+terraform init
+terraform plan -out pwdevops_plan.out
+terraform apply
+```
+4. Upload Docker images to the AWS ECR
+5. Now complete the rest of the Networking (Internet Gateway, Routing, NAT, ALB)
+```
+cd terraform
+terraform apply --var-file aws_ecr.tf
+```
