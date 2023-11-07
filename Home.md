@@ -7,6 +7,8 @@
   * **Architecture**
     * [High Level Diagram](https://github.com/chessz/fargate-go-webapp/wiki/High-Level-Diagram)
     * [Pipeline](https://github.com/chessz/github-wiki-sidebar/wiki/Pipeline)
-    * [Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+  * **Improvement**
+    * [AWS Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
+    * [Pipeline Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
     * [Disclaimer](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/chessz/github-wiki-sidebar/wiki/Roadmap)
