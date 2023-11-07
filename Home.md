@@ -11,4 +11,3 @@
     * [AWS Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
     * [Pipeline Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
     * [Disclaimer](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/chessz/github-wiki-sidebar/wiki/Roadmap)
