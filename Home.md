@@ -1,5 +1,5 @@
   * [Home](https://github.com/chessz/fargate-go-webapp/wiki)
-  * [Installation](https://github.com/chessz/fargate-go-webapp/wiki/Installation)
+  * **Installation**
     * [Prompt Installation](https://github.com/chessz/fargate-go-webapp/wiki/Prompt-Installation)
     * [Manual Installation](https://github.com/chessz/fargate-go-webapp/wiki/Manual-Installation)
   * **DevOps Cheatsheet**
