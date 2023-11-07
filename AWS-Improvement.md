@@ -42,8 +42,8 @@ This exercise is just at best trying to showcase what could be possible with var
 
 4. **Origin Security:** Restrict access to your Fargate tasks by allowing only CloudFront to access them. Lock down security groups and network configurations accordingly.
 
-5. **Monitoring and Logging: **Set up CloudFront access logs and integrate with AWS CloudWatch and AWS WAF WebACL logging for security and performance monitoring.
+5. **Monitoring and Logging:** Set up CloudFront access logs and integrate with AWS CloudWatch and AWS WAF WebACL logging for security and performance monitoring.
 
-6. **High Availability: **Deploy CloudFront in multiple AWS regions to ensure high availability and redundancy.
+6. **High Availability:** Deploy CloudFront in multiple AWS regions to ensure high availability and redundancy.
 
-7. **Application Security: ** SSL can be issues and integrate with AWS ACM to secure the application using SSL/TLS
+7. **Application Security:** SSL can be issues and integrate with AWS ACM to secure the application using SSL/TLS
