@@ -6,9 +6,9 @@ This exercise is just at best trying to showcase what could be possible with var
 
 ### Availability
 
-1. **Multi-AZ Deployment:** Deploy your ECS Fargate tasks in multiple Availability Zones (AZs) to ensure high availability. This protects against AZ failures.
+1. **Multi-AZ Deployment:** Deploy your ECS Fargate tasks in multiple Availability Zones (AZs) to ensure high availability. This protects against AZ failures. (Use multiple subnet and VPCs)
 
-2. **Auto Scaling:** Implement Auto Scaling for your Fargate services to automatically adjust the number of tasks based on traffic or resource utilization.
+2. **Auto Scaling:** Implement Auto Scaling for your Fargate services to automatically adjust the number of tasks based on traffic or resource utilization. (Partly implemented)
 
 3. **Load Balancing:** Use an Application Load Balancer (ALB) or Network Load Balancer (NLB) to distribute traffic evenly across multiple containers in your Fargate service.
 
