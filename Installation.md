@@ -1,5 +1,7 @@
 # Installation
 
+This is a demo of deploying a Go Web Application onto AWS Account using Containerised docker within Elastic Container Registry (ECR) and Fargate implementation.
+
 ## Introduction
 
 This will orchestrate a Terraform deployment onto any region of your choice in AWS account.
