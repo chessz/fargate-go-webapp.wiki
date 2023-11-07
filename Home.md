@@ -5,7 +5,8 @@
   * **DevOps Cheatsheet**
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
   * **Architecture**
-    * [Diagram](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Diagram](https://github.com/chessz/github-wiki-sidebar/wiki/Diagram)
+    * [Pipeline](https://github.com/chessz/github-wiki-sidebar/wiki/Pipeline)
     * [Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Disclaimer](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/chessz/github-wiki-sidebar/wiki/Roadmap)
