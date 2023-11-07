@@ -6,9 +6,9 @@ This will orchestrate a Terraform deployment onto any region of your choice in A
 
 ## Pre-requisite
 
-Few of command line interfaces (CLIs) that's required to deploy this Patchwork Go Application to AWS.
+Command line interfaces (CLIs) that's required to deploy this Patchwork's Web Application to AWS.
 
-** Note: This is the current version (Windows choco), and likely other version slightly older/newer would work too. 
+** Note: ** This is my current version (using Windows choco), and likely other version slightly older/newer would work too. 
 
 * Terraform CLI (``e.g Terraform v.1.6.3``)
 * AWS CLI (``e.g aws-cli/2.13.32 Python/3.11.6 Windows/10 exe/AMD64 prompt/off``)
@@ -27,16 +27,15 @@ aws_access_key = youraccesskey
 aws_secret_key = yoursecretkey
 aws_region = yourawsregion
 ```
-3. Run terraform command and start create your infrastructure
+3. Now complete the rest of the Networking (Internet Gateway, Routing, NAT, ALB)
 ```
 cd terraform
 terraform init
-terraform plan -out pwdevops_plan.out
-terraform apply
-```
-4. Upload Docker images to the AWS ECR
-5. Now complete the rest of the Networking (Internet Gateway, Routing, NAT, ALB)
-```
-cd terraform
 terraform apply --var-file aws_ecr.tf
 ```
+4. Run terraform command and start create your infrastructure
+```
+cd terraform
+terraform apply --var-file main.tf
+```
+5. The terraform should produce an ALB URL and just append it with port 8080
