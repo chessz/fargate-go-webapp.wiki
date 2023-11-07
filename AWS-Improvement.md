@@ -4,7 +4,7 @@ This exercise is just at best trying to showcase what could be possible with var
 
 ## AWS Implementation
 
-### Availability:
+### Availability
 
 1. **Multi-AZ Deployment:** Deploy your ECS Fargate tasks in multiple Availability Zones (AZs) to ensure high availability. This protects against AZ failures.
 
