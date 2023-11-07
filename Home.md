@@ -1,4 +1,4 @@
-  * [Home](https://github.com/chessz/github-wiki-sidebar/wiki/Home)
+  * [Home](https://github.com/chessz/wiki/Home)
   * [Installation](https://github.com/chessz/github-wiki-sidebar/wiki/Installation)
   * [DevOps Cheatsheet](https://github.com/chessz/fargate-go-webapp/wiki/DevOps-Tips)
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
