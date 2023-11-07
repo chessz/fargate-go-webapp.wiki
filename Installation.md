@@ -23,21 +23,30 @@ Command line interfaces (CLIs) that's required to deploy this Patchwork's Web Ap
 ## Step-by-step instruction (Manual)
 
 1. Clone this repository ``git clone git@github.com:chessz/<name of the repo>.git``
-2. Go to terraform folder and create the terraform.tfvars file as follows
+2. Go to the terraform folder and create the terraform.tfvars file as follows
 ```
 aws_access_key = youraccesskey
 aws_secret_key = yoursecretkey
 aws_region = yourawsregion
 ```
-3. Now complete the rest of the Networking (Internet Gateway, Routing, NAT, ALB)
+3. Now setup the initial ECR namespace to use your Docker image (We will push this image using docker CLI)
 ```
 cd terraform
 terraform init
 terraform apply --var-file aws_ecr.tf
 ```
-4. Run terraform command and start create your infrastructure
+4. Now we will authenticate to AWS ECR (Docker registry) and push the image
+** Note: ** Please change the ECR URI as per the output of the terraform above
+e.g: AWS ECR URI: 256111890451.dkr.ecr.us-east-1.amazonaws.com
+```
+aws ecr get-login-password --region <your region> | docker login --username AWS --password-stdin 256111890451.dkr.ecr.us-east-1.amazonaws.com
+docker build -t pw_ecr_dsop_webapp .
+docker tag pw_ecr_dsop_webapp:latest <ECR URI>/pw_ecr_dsop_webapp:latest
+docker push <ECR URI>/pw_ecr_dsop_webapp:latest
+```
+5. Run terraform command and start create your infrastructure
 ```
 cd terraform
 terraform apply --var-file main.tf
 ```
-5. The terraform should produce an ALB URL and just append it with port 8080
+6. The terraform should produce an ALB URL and just append it with port 8080
