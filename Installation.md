@@ -40,9 +40,9 @@ terraform init
 terraform apply --var-file aws_ecr.tf
 ```
 5. Now we will authenticate to AWS ECR (Docker registry) and push the image
-** Note: ** Please change the ECR URI as per the output of the terraform above
-e.g: AWS ECR URI: 256111890451.dkr.ecr.us-east-1.amazonaws.com
-e.g: Docker artifact and version: pw_ecr_dsop_webapp:latest
+- **Note:** Please change the ECR URI as per the output of the terraform above
+  - e.g: AWS ECR URI: 256111890451.dkr.ecr.us-east-1.amazonaws.com
+  - e.g: Docker artifact and version: pw_ecr_dsop_webapp:latest
 ```
 export AWS_ECR_URI="<your ecr uri>"
 export AWS_REGION="<your region>"
