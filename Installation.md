@@ -42,17 +42,19 @@ terraform apply --var-file aws_ecr.tf
 5. Now we will authenticate to AWS ECR (Docker registry) and push the image
 ** Note: ** Please change the ECR URI as per the output of the terraform above
 e.g: AWS ECR URI: 256111890451.dkr.ecr.us-east-1.amazonaws.com
+e.g: Docker artifact and version: pw_ecr_dsop_webapp:latest
 ```
-export AWS_ECR_URI="<your ecr uri>
-export AWS_REGION="<your region>
-aws ecr get-login-password --region ${AWS_REGION} | docker login --username AWS --password-stdin $AWS_ECR_URI
+export AWS_ECR_URI="<your ecr uri>"
+export AWS_REGION="<your region>"
+export DOCKER_IMAGE="<your docker artifact:version>"
+aws ecr get-login-password --region ${AWS_REGION} | docker login --username AWS --password-stdin ${AWS_ECR_URI}
 docker build -t pw_ecr_dsop_webapp .
-docker tag pw_ecr_dsop_webapp:latest ${AWS_ECR_URI}/pw_ecr_dsop_webapp:latest
-docker push ${AWS_ECR_URI}/pw_ecr_dsop_webapp:latest
+docker tag pw_ecr_dsop_webapp:latest ${AWS_ECR_URI}/${DOCKER_IMAGE}
+docker push ${AWS_ECR_URI}/${DOCKER_IMAGE}
 ```
 6. Run terraform command and start create your infrastructure
 ```
 cd terraform
 terraform apply --var-file main.tf
 ```
-6. The terraform should produce an ALB URL and just append it with port 8080
+7. The terraform should produce an ALB URL and just append it with port 8080
