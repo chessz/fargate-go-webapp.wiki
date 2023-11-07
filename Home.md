@@ -1,7 +1,7 @@
   * [Home](https://github.com/chessz/github-wiki-sidebar/wiki/Home)
+  * [Installation](https://github.com/chessz/github-wiki-sidebar/wiki/Installation)
   * [DevOps Cheatsheet](https://github.com/chessz/fargate-go-webapp/wiki/DevOps-Tips)
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
-  * [Installation](https://github.com/chessz/github-wiki-sidebar/wiki/Installation)
   * [Usage](https://github.com/chessz/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
