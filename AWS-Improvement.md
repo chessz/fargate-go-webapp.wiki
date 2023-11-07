@@ -31,3 +31,19 @@ This exercise is just at best trying to showcase what could be possible with var
 6. **Secrets Management:** Store sensitive information such as database credentials in AWS Secrets Manager or Systems Manager Parameter Store and retrieve them securely.
 
 7. **Container Security:** Regularly update and scan your container images for vulnerabilities. Implement AWS Fargate security groups to restrict network traffic.
+
+### Using AWS CloudFront
+
+1. **Content Delivery:** For improving content delivery and DDoS protection, integrate Amazon CloudFront with your ECS Fargate deployment.
+
+2. **Cache Management:** Configure CloudFront to cache and serve content closer to the end-users, reducing the load on your Fargate containers.
+
+3. **Web Application Firewall (WAF):** Use AWS WAF in conjunction with CloudFront to protect against web application attacks and common exploits.
+
+4. **Origin Security:** Restrict access to your Fargate tasks by allowing only CloudFront to access them. Lock down security groups and network configurations accordingly.
+
+5. **Monitoring and Logging: **Set up CloudFront access logs and integrate with AWS CloudWatch and AWS WAF WebACL logging for security and performance monitoring.
+
+6. **High Availability: **Deploy CloudFront in multiple AWS regions to ensure high availability and redundancy.
+
+7. **Application Security: ** SSL can be issues and integrate with AWS ACM to secure the application using SSL/TLS
