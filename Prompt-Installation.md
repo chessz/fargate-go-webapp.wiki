@@ -1,6 +1,6 @@
 # Prompt Installation
 
-There's a simplify bash script that can try to install the Fargate Deployment using the bash script.
+There's a automatic installation that will build the docker and run the Terraform task and orchestrate the Fargate Deployment using the bash script.
 
 ## Execute the install.sh
 
