@@ -1,8 +1,8 @@
   * [Home](https://github.com/chessz/fargate-go-webapp/wiki)
-  * **Installation**
+  * **[Installation]**
     * [Prompt Installation](https://github.com/chessz/fargate-go-webapp/wiki/Prompt-Installation)
     * [Manual Installation](https://github.com/chessz/fargate-go-webapp/wiki/Manual-Installation)
-  * **DevOps Cheatsheet**
+  * **[DevOps Cheatsheet]**
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
   * **[Architecture]**
     * [Diagram](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
