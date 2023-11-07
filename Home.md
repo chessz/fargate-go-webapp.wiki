@@ -6,7 +6,7 @@
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
   * **Architecture**
     * [High Level Diagram](https://github.com/chessz/fargate-go-webapp/wiki/High-Level-Diagram)
-    * [Pipeline](https://github.com/chessz/github-wiki-sidebar/wiki/Pipeline)
+    * [Pipeline](https://github.com/chessz/fargate-go-webapp/wiki/Pipeline)
   * **Improvement**
     * [AWS Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
     * [Pipeline Improvement](https://github.com/chessz/github-wiki-sidebar/wiki/AWS-Improvement)
