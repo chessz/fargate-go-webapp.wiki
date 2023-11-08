@@ -9,6 +9,7 @@
     * [High Level Diagram](https://github.com/chessz/fargate-go-webapp/wiki/High-Level-Diagram)
     * [Pipeline](https://github.com/chessz/fargate-go-webapp/wiki/Pipeline)
   * **Improvement**
+    * [Web Monitoring](https://github.com/chessz/fargate-go-webapp/wiki/HTTPError-Monitoring)
     * [AWS Improvement](https://github.com/chessz/fargate-go-webapp/wiki/AWS-Improvement)
     * [Pipeline Improvement](https://github.com/chessz/fargate-go-webapp/wiki/Pipeline-Improvement)
     * [Disclaimer](https://github.com/chessz/fargate-go-webapp/wiki/Disclaimer)
