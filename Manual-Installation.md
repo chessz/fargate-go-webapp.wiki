@@ -39,8 +39,8 @@ aws_region = yourawsregion
 4. Now setup the initial ECR namespace to use your Docker image (We will push this image using docker CLI)
 ```
 cd terraform
-terraform init
-terraform apply -target=aws_ecr_repository.pw_ecr_dsop_webapp -auto-approve
+terraform init -backend-config=backend.tfvars
+terraform apply -auto-approve
 ```
 > Note: If you see ECR error, delete the ECR registry via CLI / Dashboard
 
