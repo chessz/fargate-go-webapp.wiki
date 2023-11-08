@@ -16,7 +16,7 @@ The followings are the areas that could improve our GitOps style Deployment and 
 
 ### 3. SCA (Software Composition Analysis)
 
-- Utilize SCA tools such as OWASP Dependency-Check or Snyk.
+- Utilize SCA tools such as OWASP Dependency-Check or Snyk or Blackduck's Synopsys Detect.
 - Identify and remediate vulnerabilities in third-party libraries and dependencies.
 - Continuously monitor for new vulnerabilities in our dependencies.
 
