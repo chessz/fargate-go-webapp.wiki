@@ -36,6 +36,21 @@ aws_secret_key = yoursecretkey
 aws_region = yourawsregion
 ```
 
+4. Now we will create and authenticate to AWS ECR (Docker registry) and push the image
+> Note: Please change the ECR URI as per the output of the terraform above
+ - e.g: $AWS_ECR_URI = 256111890451.dkr.ecr.us-east-1.amazonaws.com
+ - e.g: $DOCKER_IMAGE = pw_ecr_dsop_webapp:latest
+```
+export AWS_ECR_URI="<your ecr uri>"
+export AWS_REGION="<your region>"
+export DOCKER_IMAGE="<your docker artifact:version>"
+aws ecr create-repository --repository-name pw_ecr_dsop_webap --region $AWS_REGION
+aws ecr get-login-password --region ${AWS_REGION} | docker login --username AWS --password-stdin ${AWS_ECR_URI}
+docker build -t pw_ecr_dsop_webapp .
+docker tag pw_ecr_dsop_webapp:latest ${AWS_ECR_URI}/${DOCKER_IMAGE}
+docker push ${AWS_ECR_URI}/${DOCKER_IMAGE}
+```
+
 4. Now setup the initial ECR namespace to use your Docker image (We will push this image using docker CLI)
 ```
 cd terraform
@@ -44,19 +59,7 @@ terraform apply -auto-approve
 ```
 > Note: If you see ECR error, delete the ECR registry via CLI / Dashboard
 
-5. Now we will authenticate to AWS ECR (Docker registry) and push the image
-> Note: Please change the ECR URI as per the output of the terraform above
- - e.g: $AWS_ECR_URI = 256111890451.dkr.ecr.us-east-1.amazonaws.com
- - e.g: $DOCKER_IMAGE = pw_ecr_dsop_webapp:latest
-```
-export AWS_ECR_URI="<your ecr uri>"
-export AWS_REGION="<your region>"
-export DOCKER_IMAGE="<your docker artifact:version>"
-aws ecr get-login-password --region ${AWS_REGION} | docker login --username AWS --password-stdin ${AWS_ECR_URI}
-docker build -t pw_ecr_dsop_webapp .
-docker tag pw_ecr_dsop_webapp:latest ${AWS_ECR_URI}/${DOCKER_IMAGE}
-docker push ${AWS_ECR_URI}/${DOCKER_IMAGE}
-```
+
 6. Run terraform command and start create your infrastructure
 ```
 cd terraform
