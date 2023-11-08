@@ -10,4 +10,4 @@
   * **Improvement**
     * [AWS Improvement](https://github.com/chessz/fargate-go-webapp/wiki/AWS-Improvement)
     * [Pipeline Improvement](https://github.com/chessz/fargate-go-webapp/wiki/Pipeline-Improvement)
-    * [Disclaimer](https://github.com/chessz/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+    * [Disclaimer](https://github.com/chessz/fargate-go-webapp/wiki/Disclaimer)
