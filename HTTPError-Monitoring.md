@@ -21,6 +21,6 @@ This is just a simplified what could be done, and more alarms and alerts can be 
   - Triggered when the CloudWatch alarm detects HTTP 500 errors.
   - Confirmation email sent for subscription.
 
-- Cloudwatch Screnshot: 
+- **Cloudwatch Screnshot**: 
 
 [[https://github.com/chessz/fargate-go-webapp/blob/main/docs/images/cloudwatch_http500.png|alt=octocat]]
