@@ -4,14 +4,14 @@ The followings are the areas that could improve our GitOps style Deployment and 
 
 ### 1. SAST (Static Application Security Testing)
 
-- Integrate a SAST tool (e.g., SonarQube, Checkmarx, or Fortify) into our pipeline.
+- Integrate a SAST tool (e.g., SonarQube, Veracode, Checkmarx, or Fortify) into our pipeline.
 - Perform code scans to identify and remediate security vulnerabilities in the source code.
 - Automate SAST as part of our code build process.
 
 ### 2. Secret Scanning
 
 - Implement a secret scanning tool like GitHub's secret scanning or GitLab's CI/CD secret detection.
-- Scan our code repositories for exposed secrets or sensitive information.
+- Scan our code repositories for exposed secrets or sensitive information using tools such as Gitleaks/Trufflehog.
 - Enforce best practices for securely managing and storing secrets.
 
 ### 3. SCA (Software Composition Analysis)
