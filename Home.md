@@ -2,6 +2,7 @@
   * **Installation**
     * [Prompt Installation](https://github.com/chessz/fargate-go-webapp/wiki/Prompt-Installation)
     * [Manual Installation](https://github.com/chessz/fargate-go-webapp/wiki/Manual-Installation)
+    * [Github Action](https://github.com/chessz/fargate-go-webapp/wiki/Github-Action-Installation)
   * **DevOps Cheatsheet**
     * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
   * **Architecture**
