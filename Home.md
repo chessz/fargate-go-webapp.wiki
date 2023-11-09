@@ -4,7 +4,7 @@
     * [Manual Installation](https://github.com/chessz/fargate-go-webapp/wiki/Manual-Installation)
     * [Github Action](https://github.com/chessz/fargate-go-webapp/wiki/Github-Action-Installation)
   * **DevOps Cheatsheet**
-    * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Tips)
+    * [Docker Commands](https://github.com/chessz/fargate-go-webapp/wiki/Docker-Commands)
   * **Architecture**
     * [High Level Diagram](https://github.com/chessz/fargate-go-webapp/wiki/High-Level-Diagram)
     * [Pipeline](https://github.com/chessz/fargate-go-webapp/wiki/Pipeline)
